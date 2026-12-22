@@ -4,22 +4,35 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>kosh-trail privacy policy</title>
-<style>
-  body { font-family: ui-monospace, "DejaVu Sans Mono", Menlo, monospace; max-width: 760px; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #e8ece8; background: #000; }
-  h1 { color: #32d74b; font-size: 1.6rem; }
-  h2 { color: #32d74b; font-size: 1.1rem; margin-top: 2rem; }
-  table { border-collapse: collapse; width: 100%; font-size: .9rem; }
-  th, td { border: 1px solid #2c3a2f; padding: .45rem .6rem; text-align: left; vertical-align: top; }
-  th { color: #8a939e; font-weight: normal; }
-  .muted { color: #8a939e; }
-  a { color: #32d74b; }
-</style>
+<link rel="icon" href="img/icon-192.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header class="top"><div class="top-in">
+  <a class="brand" href="index.html"><img src="img/icon-192.png" alt="">kosh-trail/</a>
+  <nav aria-label="Site">
+    <a href="index.html">home</a>
+    <a href="guide.html">guide</a>
+    <a href="privacy-policy.html" aria-current="page">privacy</a>
+    <a href="delete-data.html">delete data</a>
+  </nav>
+</div></header>
+
+<main>
 <h1>kosh-trail privacy policy</h1>
 <p class="muted">Effective: 15 December 2026 · App: kosh-trail (com.koshtrail.kosh_trail) · Developer: koshtech</p>
+<ul class="chips" aria-label="On this page">
+  <li><a href="#summary">Summary</a></li>
+  <li><a href="#what-the-app-uses-and-why">What the app uses and why</a></li>
+  <li><a href="#bluetooth-sharing">Bluetooth sharing</a></li>
+  <li><a href="#background-location">Background location</a></li>
+  <li><a href="#what-we-do-not-do">What we do not do</a></li>
+  <li><a href="#keeping-and-deleting-your-data">Keeping and deleting your data</a></li>
+  <li><a href="#children">Children</a></li>
+  <li><a href="#changes">Changes</a></li>
+</ul>
 
-<h2>Summary</h2>
+<h2 id="summary">Summary</h2>
 <ul>
   <li>No account, no servers, no ads, no analytics, no crash reporting.</li>
   <li>The app has no internet permission. It cannot send anything to us or to anyone online.</li>
@@ -27,8 +40,8 @@
   <li>While monitoring is on, your phone sends a small Bluetooth signal with your position to nearby phones in your hiking group.</li>
 </ul>
 
-<h2>What the app uses and why</h2>
-<table>
+<h2 id="what-the-app-uses-and-why">What the app uses and why</h2>
+<div class="table-wrap"><table>
   <tr><th>Data</th><th>Why</th><th>Where it goes</th></tr>
   <tr>
     <td>Precise location, also in the background while monitoring is on</td>
@@ -55,15 +68,15 @@
     <td>Radar and alerts.</td>
     <td>Kept in memory while the app runs. Not saved.</td>
   </tr>
-</table>
+</table></div>
 
-<h2>Bluetooth sharing</h2>
+<h2 id="bluetooth-sharing">Bluetooth sharing</h2>
 <p>While monitoring is on, the app broadcasts a 13-byte Bluetooth Low Energy message: group code, member number, role, off-trail flag, and your latitude and longitude. Phones in your group may pass it on (up to two relays) so it reaches further. These broadcasts are not encrypted. Any nearby Bluetooth device that listens could receive them. They stop when you pause or end the hike, or leave the group.</p>
 
-<h2>Background location</h2>
+<h2 id="background-location">Background location</h2>
 <p>The app uses location in the background only while monitoring is on, which is shown by a notification. This is so off-trail and group alerts keep working with the screen locked and the phone in your pocket.</p>
 
-<h2>What we do not do</h2>
+<h2 id="what-we-do-not-do">What we do not do</h2>
 <ul>
   <li>We do not collect, receive or store any of your data on servers. We have no servers.</li>
   <li>We do not sell or share data with advertisers or data brokers.</li>
@@ -71,7 +84,7 @@
   <li>The app turns off Android cloud backup, so your data is not copied to cloud backups.</li>
 </ul>
 
-<h2>Keeping and deleting your data</h2>
+<h2 id="keeping-and-deleting-your-data">Keeping and deleting your data</h2>
 <ul>
   <li>Delete a saved trail in the app (Saved trails).</li>
   <li>Leave an event, or end it as organiser, to delete the roster. Rosters also delete themselves after the event's last day.</li>
@@ -79,14 +92,19 @@
   <li>We hold no copy, so there is nothing for us to delete.</li>
 </ul>
 
-<h2>Children</h2>
+<h2 id="children">Children</h2>
 <p>The app is not directed at children under 13.</p>
 
-<h2>Changes</h2>
+<h2 id="changes">Changes</h2>
 <p>If this policy changes, the new version will be posted at this address with a new effective date.</p>
 
-<h2>Contact</h2>
+<h2 id="contact">Contact</h2>
 <p>koshtech · <a href="mailto:koshtech.site@gmail.com">koshtech.site@gmail.com</a></p>
-<p class="muted">How to use the app: <a href="guide.html">guide with screenshots</a> · <a href="index.html">Home</a></p>
+</main>
+
+<footer><div class="foot-in">
+  <span>koshtech · <a href="mailto:koshtech.site@gmail.com">koshtech.site@gmail.com</a></span>
+  <span>kosh-trail · offline hike safety</span>
+</div></footer>
 </body>
 </html>
